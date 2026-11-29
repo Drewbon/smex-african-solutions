@@ -1,0 +1,257 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 760" width="100%" height="auto" font-family="&#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    
+    <filter id="cardShadow" x="-8%" y="-8%" width="116%" height="118%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#14231c" flood-opacity="0.22" />
+    </filter>
+    <filter id="nodeShadow" x="-12%" y="-12%" width="124%" height="124%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#14231c" flood-opacity="0.25" />
+    </filter>
+
+    
+    <marker id="arrowDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e352b" />
+    </marker>
+    <marker id="arrowMuted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 2 L 10 5 L 0 8 z" fill="#3b574b" />
+    </marker>
+
+    
+    <linearGradient id="greenNodeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7ca653" />
+      <stop offset="100%" stop-color="#5d8439" />
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8ab360" />
+      <stop offset="100%" stop-color="#567934" />
+    </linearGradient>
+  </defs>
+
+  
+  <text x="36" y="48" font-size="30" font-weight="700" fill="#5e3a33" letter-spacing="0.5">
+    SMEX ECOSYSTEM – <tspan font-size="25" font-weight="600">THE APPROACH</tspan>
+  </text>
+  <line x1="36" y1="60" x2="1364" y2="60" stroke="#7c8f83" stroke-width="1.5" />
+
+  
+  <g fill="none" stroke-linecap="round">
+    
+    <path d="M 465 185 C 620 85, 1110 85, 1110 175 C 1110 218, 1045 245, 978 265" stroke="#1e352b" stroke-width="2.5" stroke-dasharray="7,5" marker-end="url(#arrowDark)" />
+
+    
+    <path d="M 355 280 C 235 390, 260 645, 510 645 C 615 645, 675 595, 718 525" stroke="#1e352b" stroke-width="2.5" stroke-dasharray="7,5" marker-end="url(#arrowDark)" />
+
+    
+    <path d="M 480 120 L 455 152" stroke="#2c4a3e" stroke-width="2.2" stroke-dasharray="5,4" marker-end="url(#arrowDark)" />
+    <path d="M 480 120 L 662 152" stroke="#2c4a3e" stroke-width="2.2" stroke-dasharray="5,4" marker-end="url(#arrowDark)" />
+
+    
+    <line x1="482" y1="210" x2="660" y2="182" stroke="#1e352b" stroke-width="2.5" stroke-dasharray="6,4" marker-start="url(#arrowDark)" marker-end="url(#arrowDark)" />
+
+    
+    <line x1="472" y1="265" x2="582" y2="314" stroke="#1e352b" stroke-width="2.5" stroke-dasharray="6,4" marker-start="url(#arrowDark)" marker-end="url(#arrowDark)" />
+
+    
+    <line x1="412" y1="295" x2="432" y2="395" stroke="#1e352b" stroke-width="2.5" stroke-dasharray="6,4" marker-end="url(#arrowDark)" />
+
+    
+    <line x1="504" y1="428" x2="588" y2="382" stroke="#1e352b" stroke-width="2.5" stroke-dasharray="6,4" marker-end="url(#arrowDark)" />
+
+    
+    <line x1="696" y1="278" x2="710" y2="250" stroke="#1e352b" stroke-width="2.5" stroke-dasharray="6,4" marker-start="url(#arrowDark)" marker-end="url(#arrowDark)" />
+
+    
+    <line x1="734" y1="332" x2="844" y2="300" stroke="#1e352b" stroke-width="2.5" stroke-dasharray="6,4" marker-end="url(#arrowDark)" />
+
+    
+    <line x1="836" y1="422" x2="884" y2="366" stroke="#1e352b" stroke-width="2.5" stroke-dasharray="6,4" marker-start="url(#arrowDark)" marker-end="url(#arrowDark)" />
+
+    
+    
+    <line x1="230" y1="142" x2="328" y2="188" stroke="#3b574b" stroke-width="2" stroke-dasharray="5,4" />
+    
+    <line x1="242" y1="342" x2="365" y2="438" stroke="#3b574b" stroke-width="2" stroke-dasharray="5,4" />
+    
+    <line x1="690" y1="605" x2="646" y2="416" stroke="#3b574b" stroke-width="2" stroke-dasharray="5,4" />
+    
+    <line x1="1005" y1="570" x2="856" y2="514" stroke="#3b574b" stroke-width="2" stroke-dasharray="5,4" />
+    
+    <line x1="1152" y1="348" x2="1002" y2="320" stroke="#3b574b" stroke-width="2" stroke-dasharray="5,4" />
+    
+    <line x1="1158" y1="115" x2="824" y2="142" stroke="#3b574b" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arrowMuted)" />
+  </g>
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="404" y="80" width="168" height="38" rx="4" fill="#dfece0" stroke="#6d8f6e" stroke-width="1.5" />
+    <rect x="398" y="76" width="8" height="46" rx="2" fill="#90b48d" />
+    <text x="488" y="104" text-anchor="middle" font-size="14" font-weight="600" fill="#1e352b">The Partnership</text>
+  </g>
+
+  
+
+  
+  <g filter="url(#nodeShadow)">
+    <circle cx="402" cy="222" r="74" fill="#a5c488" stroke="#5b7d3a" stroke-width="2.5" />
+    <circle cx="402" cy="222" r="65" fill="#ffffff" />
+    
+    <path d="M 366 198 C 374 196, 384 200, 388 206 C 392 211, 398 214, 396 221 C 394 227, 390 232, 388 240 C 386 246, 381 249, 378 244 C 375 238, 375 230, 371 225 C 365 221, 357 219, 356 211 C 355 204, 360 199, 366 198 Z" fill="#1d8348" />
+    <text x="424" y="216" text-anchor="middle" font-size="18" font-weight="800" fill="#1d8348" letter-spacing="0.5">SMEX</text>
+    <text x="424" y="227" text-anchor="middle" font-size="6.5" font-weight="700" fill="#2e5942" letter-spacing="0.8">AFRICAN</text>
+    <rect x="401" y="230" width="46" height="8" rx="1.5" fill="#1d8348" />
+    <text x="424" y="236" text-anchor="middle" font-size="5.5" font-weight="700" fill="#ffffff" letter-spacing="0.5">SOLUTIONS</text>
+    <text x="424" y="245" text-anchor="middle" font-size="5.2" font-weight="600" fill="#4a6356">LIMITED</text>
+  </g>
+
+  
+  <g filter="url(#nodeShadow)">
+    <circle cx="742" cy="176" r="74" fill="#a5c488" stroke="#5b7d3a" stroke-width="2.5" />
+    <circle cx="742" cy="176" r="65" fill="url(#greenNodeGrad)" />
+    <text x="742" y="182" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">Nananom</text>
+  </g>
+
+  
+  <g filter="url(#nodeShadow)">
+    <circle cx="656" cy="346" r="72" fill="#a5c488" stroke="#5b7d3a" stroke-width="2.5" />
+    <circle cx="656" cy="346" r="63" fill="url(#greenNodeGrad)" />
+    <text x="656" y="352" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">Farmers</text>
+  </g>
+
+  
+  <g filter="url(#nodeShadow)">
+    <circle cx="922" cy="296" r="74" fill="#a5c488" stroke="#5b7d3a" stroke-width="2.5" />
+    <circle cx="922" cy="296" r="65" fill="#edf4e8" />
+    
+    <path d="M 948 272 L 932 276 C 940 272, 946 263, 952 254 C 953 263, 952 271, 958 276 C 962 280, 963 288, 960 295 C 958 289, 953 285, 948 282 Z" fill="#2b3d28" />
+    <circle cx="932" cy="274" r="3" fill="#6b9445" />
+    <text x="914" y="303" text-anchor="middle" font-size="14.5" font-weight="800" fill="#233320" letter-spacing="0.4">PRODUCERS</text>
+    <line x1="874" y1="313" x2="890" y2="313" stroke="#233320" stroke-width="1.2" />
+    <text x="914" y="316" text-anchor="middle" font-size="8.5" font-weight="700" fill="#233320" letter-spacing="1.8">MARKET</text>
+    <line x1="938" y1="313" x2="954" y2="313" stroke="#233320" stroke-width="1.2" />
+  </g>
+
+  
+  <g filter="url(#nodeShadow)">
+    <circle cx="442" cy="472" r="74" fill="#8b9991" stroke="#36473f" stroke-width="2.5" />
+    <circle cx="442" cy="472" r="65" fill="#ffffff" />
+    <rect x="386" y="451" width="112" height="42" rx="4" fill="#111614" />
+    <circle cx="408" cy="472" r="14" fill="none" stroke="#ffffff" stroke-width="2" />
+    <circle cx="408" cy="472" r="8" fill="none" stroke="#8eb663" stroke-width="1.5" />
+    <text x="458" y="471" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff" letter-spacing="1.2">AITST</text>
+    <text x="458" y="483" text-anchor="middle" font-size="6.8" font-weight="600" fill="#cfd8d3" letter-spacing="1">FOUNDATION</text>
+  </g>
+
+  
+  <g filter="url(#nodeShadow)">
+    <circle cx="784" cy="474" r="74" fill="#a5c488" stroke="#5b7d3a" stroke-width="2.5" />
+    <circle cx="784" cy="474" r="65" fill="#2b3d35" />
+    
+    <circle cx="764" cy="452" r="9" fill="#9bc276" />
+    <path d="M 748 486 C 748 472, 780 472, 780 486 Z" fill="#9bc276" />
+    <circle cx="804" cy="452" r="9" fill="#9bc276" />
+    <path d="M 788 486 C 788 472, 820 472, 820 486 Z" fill="#9bc276" />
+    <circle cx="784" cy="448" r="10.5" fill="#d9ead3" />
+    <path d="M 765 488 C 765 471, 803 471, 803 488 Z" fill="#d9ead3" />
+    
+    <rect x="738" y="468" width="92" height="22" rx="3" fill="#182620" stroke="#8eb663" stroke-width="1.2" />
+    <text x="784" y="483" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" letter-spacing="0.8">CUSTOMERS</text>
+  </g>
+
+  
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="42" y="92" width="188" height="148" rx="6" fill="#2f483e" />
+    <line x1="242" y1="92" x2="242" y2="240" stroke="#2f483e" stroke-width="3" />
+    <text x="54" y="114" font-size="12.2" fill="#f3f7f4">
+      <tspan x="54" dy="0">SMEX is the brain behind</tspan>
+      <tspan x="54" dy="16">the African Agricultural</tspan>
+      <tspan x="54" dy="16">Revolution and seeks to</tspan>
+      <tspan x="54" dy="16">create an agricultural</tspan>
+      <tspan x="54" dy="16">value chain/economy</tspan>
+      <tspan x="54" dy="16">that would benefit all</tspan>
+      <tspan x="54" dy="16">stakeholders.</tspan>
+    </text>
+  </g>
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="42" y="340" width="188" height="352" rx="6" fill="#2f483e" />
+    <line x1="242" y1="340" x2="242" y2="692" stroke="#2f483e" stroke-width="3" />
+    <text x="54" y="362" font-size="12" fill="#f3f7f4">
+      <tspan x="54" dy="0">African International</tspan>
+      <tspan x="54" dy="15.5">Technology for Societal</tspan>
+      <tspan x="54" dy="15.5">Transformation (AITST) is</tspan>
+      <tspan x="54" dy="15.5">an impact foundation</tspan>
+      <tspan x="54" dy="15.5">established to uplift and</tspan>
+      <tspan x="54" dy="15.5">empower rural</tspan>
+      <tspan x="54" dy="15.5">communities of Sub-</tspan>
+      <tspan x="54" dy="15.5">Saharan Africa using</tspan>
+      <tspan x="54" dy="15.5">capacity building and</tspan>
+      <tspan x="54" dy="15.5">modern farming</tspan>
+      <tspan x="54" dy="15.5">technological practices.</tspan>
+      <tspan x="54" dy="15.5">Their focus sectors are</tspan>
+      <tspan x="54" dy="15.5">Agriculture, Healthcare and</tspan>
+      <tspan x="54" dy="15.5">Renewable Energy.</tspan>
+      <tspan x="54" dy="15.5">Currently has a US$59m</tspan>
+      <tspan x="54" dy="15.5">Cashew Infrastructure</tspan>
+      <tspan x="54" dy="15.5">Development Project in</tspan>
+      <tspan x="54" dy="15.5">Zambia.</tspan>
+    </text>
+  </g>
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="698" y="605" width="184" height="122" rx="6" fill="#2f483e" />
+    <line x1="690" y1="605" x2="690" y2="727" stroke="#2f483e" stroke-width="3" />
+    <text x="710" y="627" font-size="12" fill="#f3f7f4">
+      <tspan x="710" dy="0">Over 200k small holder</tspan>
+      <tspan x="710" dy="16">farmers and counting, to</tspan>
+      <tspan x="710" dy="16">be organized into a</tspan>
+      <tspan x="710" dy="16">cooperative to operate a</tspan>
+      <tspan x="710" dy="16">single unit to support</tspan>
+      <tspan x="710" dy="16">large scale farming .</tspan>
+    </text>
+  </g>
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="1014" y="534" width="184" height="124" rx="6" fill="#2f483e" />
+    <line x1="1005" y1="534" x2="1005" y2="658" stroke="#2f483e" stroke-width="3" />
+    <text x="1026" y="556" font-size="12" fill="#f3f7f4">
+      <tspan x="1026" dy="0">Local off-takers secured</tspan>
+      <tspan x="1026" dy="16">for the project while</tspan>
+      <tspan x="1026" dy="16">international off-takers</tspan>
+      <tspan x="1026" dy="16">are available and willing</tspan>
+      <tspan x="1026" dy="16">to buy produce in large</tspan>
+      <tspan x="1026" dy="16">quantities.</tspan>
+    </text>
+  </g>
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="1162" y="314" width="184" height="124" rx="6" fill="#2f483e" />
+    <line x1="1152" y1="314" x2="1152" y2="438" stroke="#2f483e" stroke-width="3" />
+    <text x="1174" y="336" font-size="12" fill="#f3f7f4">
+      <tspan x="1174" dy="0">Providers of digital</tspan>
+      <tspan x="1174" dy="16">platform that gives market</tspan>
+      <tspan x="1174" dy="16">linkages and access to</tspan>
+      <tspan x="1174" dy="16">other partners e.g. UNDP,</tspan>
+      <tspan x="1174" dy="16">Princess Trust and UN</tspan>
+      <tspan x="1174" dy="16">Women in Senegal.</tspan>
+    </text>
+  </g>
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="1168" y="82" width="184" height="124" rx="6" fill="#2f483e" />
+    <line x1="1158" y1="82" x2="1158" y2="206" stroke="#2f483e" stroke-width="3" />
+    <text x="1180" y="104" font-size="12" fill="#f3f7f4">
+      <tspan x="1180" dy="0">Nananom (local Chiefs)</tspan>
+      <tspan x="1180" dy="16">are land owners and have</tspan>
+      <tspan x="1180" dy="16">contributed in equity,</tspan>
+      <tspan x="1180" dy="16">20,000 hectares of land</tspan>
+      <tspan x="1180" dy="16">for the project.</tspan>
+    </text>
+  </g>
+</svg>

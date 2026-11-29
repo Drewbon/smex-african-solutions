@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 820" width="100%" height="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <filter id="cardShadow" x="-6%" y="-6%" width="115%" height="118%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#1E293B" flood-opacity="0.08" />
+    </filter>
+    <filter id="softShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1E293B" flood-opacity="0.05" />
+    </filter>
+
+    <linearGradient id="greenCard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#84B14C" />
+      <stop offset="100%" stop-color="#6F9B3B" />
+    </linearGradient>
+    <linearGradient id="silverCard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F1F5F9" />
+      <stop offset="100%" stop-color="#E2E8F0" />
+    </linearGradient>
+
+    <marker id="arrowBlack" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#1E293B" />
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#DC2626" />
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#2563EB" />
+    </marker>
+  </defs>
+
+  
+  <rect x="24" y="20" width="1144" height="222" rx="14" fill="#F8FAFC" fill-opacity="0.72" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="7 5" filter="url(#softShadow)" />
+
+  
+  <rect x="116" y="264" width="1052" height="332" rx="14" fill="#F8FAFC" fill-opacity="0.58" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="7 5" filter="url(#softShadow)" />
+
+  
+  <rect x="116" y="618" width="760" height="176" rx="14" fill="#F8FAFC" fill-opacity="0.58" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="7 5" filter="url(#softShadow)" />
+
+  
+  <path d="M 96 298 L 76 298 L 76 562 L 96 562 M 56 430 L 76 430" fill="none" stroke="#3B82F6" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+
+  
+  <path d="M 272 58 L 1030 58" fill="none" stroke="#1E293B" stroke-width="2.2" />
+  <path d="M 272 58 L 272 90" fill="none" stroke="#1E293B" stroke-width="2.2" marker-end="url(#arrowBlack)" />
+  <path d="M 1030 58 L 1030 90" fill="none" stroke="#1E293B" stroke-width="2.2" marker-end="url(#arrowBlack)" />
+
+  
+  <path d="M 426 142 L 478 142" fill="none" stroke="#1E293B" stroke-width="2.2" marker-end="url(#arrowBlack)" />
+  <path d="M 478 164 L 426 164" fill="none" stroke="#1E293B" stroke-width="2.2" marker-end="url(#arrowBlack)" />
+
+  
+  <path d="M 764 142 L 876 142" fill="none" stroke="#1E293B" stroke-width="2.2" marker-end="url(#arrowBlack)" />
+  <path d="M 876 164 L 764 164" fill="none" stroke="#1E293B" stroke-width="2.2" marker-end="url(#arrowBlack)" />
+
+  
+  <path d="M 245 212 L 245 244 L 1002 244 L 1002 292" fill="none" stroke="#2563EB" stroke-width="2.2" marker-end="url(#arrowBlue)" />
+  <path d="M 1030 212 L 1030 292" fill="none" stroke="#2563EB" stroke-width="2.2" marker-end="url(#arrowBlue)" />
+
+  
+  <path d="M 272 212 L 272 292" fill="none" stroke="#2563EB" stroke-width="2.2" marker-end="url(#arrowBlue)" />
+
+  
+  <path d="M 272 412 L 272 478" fill="none" stroke="#2563EB" stroke-width="2.2" marker-end="url(#arrowBlue)" />
+
+  
+  <path d="M 426 352 L 478 352" fill="none" stroke="#DC2626" stroke-width="2.2" marker-end="url(#arrowRed)" />
+
+  
+  <path d="M 764 352 L 796 352 L 796 458 L 892 458 L 892 478" fill="none" stroke="#DC2626" stroke-width="2.2" marker-end="url(#arrowRed)" />
+
+  
+  <path d="M 486 538 L 434 538" fill="none" stroke="#DC2626" stroke-width="2.2" marker-end="url(#arrowRed)" />
+
+  
+  <path d="M 1002 412 L 1002 478" fill="none" stroke="#DC2626" stroke-width="2.2" marker-end="url(#arrowRed)" />
+  <path d="M 1046 478 L 1046 412" fill="none" stroke="#DC2626" stroke-width="2.2" marker-end="url(#arrowRed)" />
+
+  
+  <path d="M 1002 292 L 1002 212" fill="none" stroke="#DC2626" stroke-width="2.2" marker-end="url(#arrowRed)" />
+  <path d="M 1046 212 L 1046 292" fill="none" stroke="#DC2626" stroke-width="2.2" marker-end="url(#arrowRed)" />
+
+  
+  <path d="M 272 644 L 272 606" fill="none" stroke="#1E293B" stroke-width="2.2" marker-end="url(#arrowBlack)" />
+
+  
+  <path d="M 764 712 L 866 712 L 866 376 L 882 376" fill="none" stroke="#1E293B" stroke-width="2.2" marker-end="url(#arrowBlack)" />
+
+  
+  <text x="42" y="54" fill="#1E293B" font-size="14.5" font-weight="bold">
+    <tspan x="42" dy="0">The Project will seek to build a solid agricultural</tspan>
+    <tspan x="42" dy="20">value chain linking production through to</tspan>
+    <tspan x="42" dy="20">end users.</tspan>
+  </text>
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="126" y="96" width="300" height="116" rx="12" fill="url(#greenCard)" stroke="#5A822B" stroke-width="1.5" />
+    <text x="276" y="128" text-anchor="middle" fill="#FFFFFF" font-size="14.5" font-weight="bold">The Consortium:</text>
+    <text x="276" y="149" text-anchor="middle" fill="#FFFFFF" font-size="13.5">Made up of SMEX, Nananom,</text>
+    <text x="276" y="168" text-anchor="middle" fill="#FFFFFF" font-size="13.5">Producers Market and AITST</text>
+    <text x="276" y="187" text-anchor="middle" fill="#FFFFFF" font-size="13.5">(Nucleus farm &amp; off-taker)</text>
+  </g>
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="486" y="96" width="278" height="116" rx="12" fill="url(#silverCard)" stroke="#94A3B8" stroke-width="1.8" />
+    <text x="625" y="141" text-anchor="middle" fill="#0F172A" font-size="15" font-weight="bold">Customers</text>
+    <text x="625" y="163" text-anchor="middle" fill="#1E293B" font-size="13.5">Both local and international</text>
+    <text x="625" y="182" text-anchor="middle" fill="#1E293B" font-size="13.5">off-takers</text>
+  </g>
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="884" y="96" width="264" height="116" rx="12" fill="url(#greenCard)" stroke="#5A822B" stroke-width="1.5" />
+    <text x="1016" y="135" text-anchor="middle" fill="#FFFFFF" font-size="14.5" font-weight="bold">Producers Market:</text>
+    <text x="1016" y="157" text-anchor="middle" fill="#FFFFFF" font-size="13.5">Providing the platform linking</text>
+    <text x="1016" y="176" text-anchor="middle" fill="#FFFFFF" font-size="13.5">farmers to consumers</text>
+  </g>
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="136" y="298" width="290" height="114" rx="12" fill="url(#greenCard)" stroke="#5A822B" stroke-width="1.5" />
+    <text x="281" y="341" text-anchor="middle" fill="#FFFFFF" font-size="14.5" font-weight="bold">Cooperatives:</text>
+    <text x="281" y="363" text-anchor="middle" fill="#FFFFFF" font-size="13.5">An independent body</text>
+    <text x="281" y="382" text-anchor="middle" fill="#FFFFFF" font-size="13.5">consisting of farmers</text>
+  </g>
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="486" y="298" width="278" height="114" rx="12" fill="url(#greenCard)" stroke="#5A822B" stroke-width="1.5" />
+    <text x="625" y="334" text-anchor="middle" fill="#FFFFFF" font-size="14.5" font-weight="bold">Credit Unions:</text>
+    <text x="625" y="355" text-anchor="middle" fill="#FFFFFF" font-size="13.5">Will be born out of the</text>
+    <text x="625" y="374" text-anchor="middle" fill="#FFFFFF" font-size="13.5">cooperatives to ensure</text>
+    <text x="625" y="393" text-anchor="middle" fill="#FFFFFF" font-size="13.5">farmers' welfare</text>
+  </g>
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="884" y="298" width="264" height="114" rx="12" fill="url(#greenCard)" stroke="#5A822B" stroke-width="1.5" />
+    <text x="1016" y="346" text-anchor="middle" fill="#FFFFFF" font-size="14.5" font-weight="bold">Farmers:</text>
+    <text x="1016" y="369" text-anchor="middle" fill="#FFFFFF" font-size="13.5">200+ small holder farmers</text>
+  </g>
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="136" y="484" width="290" height="106" rx="12" fill="url(#greenCard)" stroke="#5A822B" stroke-width="1.5" />
+    <text x="281" y="529" text-anchor="middle" fill="#FFFFFF" font-size="14.5" font-weight="bold">Land</text>
+    <text x="281" y="551" text-anchor="middle" fill="#FFFFFF" font-size="13.5">(10,000 acres)</text>
+  </g>
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="486" y="484" width="278" height="106" rx="12" fill="url(#greenCard)" stroke="#5A822B" stroke-width="1.5" />
+    <text x="625" y="529" text-anchor="middle" fill="#FFFFFF" font-size="14.5" font-weight="bold">Dam/Irrigation Systems</text>
+    <text x="625" y="551" text-anchor="middle" fill="#FFFFFF" font-size="13.5">(nder construction)</text>
+  </g>
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="884" y="484" width="264" height="106" rx="12" fill="url(#greenCard)" stroke="#5A822B" stroke-width="1.5" />
+    <text x="1016" y="518" text-anchor="middle" fill="#FFFFFF" font-size="14.5" font-weight="bold">Farm Blocks:</text>
+    <text x="1016" y="539" text-anchor="middle" fill="#FFFFFF" font-size="13.5">Farm lands will be organize</text>
+    <text x="1016" y="558" text-anchor="middle" fill="#FFFFFF" font-size="13.5">into various blocks to produce</text>
+    <text x="1016" y="577" text-anchor="middle" fill="#FFFFFF" font-size="13.5">different crops.</text>
+  </g>
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="136" y="646" width="290" height="122" rx="12" fill="url(#greenCard)" stroke="#5A822B" stroke-width="1.5" />
+    <text x="281" y="681" text-anchor="middle" fill="#FFFFFF" font-size="14.5" font-weight="bold">Technological Support</text>
+    <text x="281" y="702" text-anchor="middle" fill="#FFFFFF" font-size="13">(Drone Service Applications</text>
+    <text x="281" y="721" text-anchor="middle" fill="#FFFFFF" font-size="13">Plant and soil monitor</text>
+    <text x="281" y="740" text-anchor="middle" fill="#FFFFFF" font-size="13">Satellite Imaging)</text>
+  </g>
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="486" y="646" width="278" height="122" rx="12" fill="url(#greenCard)" stroke="#5A822B" stroke-width="1.5" />
+    <text x="625" y="684" text-anchor="middle" fill="#FFFFFF" font-size="14.5" font-weight="bold">AITST</text>
+    <text x="625" y="706" text-anchor="middle" fill="#FFFFFF" font-size="13.5">Will bring on board its vast</text>
+    <text x="625" y="725" text-anchor="middle" fill="#FFFFFF" font-size="13.5">experience in Agriculture to</text>
+    <text x="625" y="744" text-anchor="middle" fill="#FFFFFF" font-size="13.5">enhance efficiency.</text>
+  </g>
+
+  
+  <text x="1202" y="328" fill="#0F172A" font-size="14.5">
+    <tspan x="1202" dy="0">Cooperatives</tspan>
+    <tspan x="1202" dy="21">will be formed</tspan>
+    <tspan x="1202" dy="21">to organize</tspan>
+    <tspan x="1202" dy="21">farmers into a</tspan>
+    <tspan x="1202" dy="21">block. The</tspan>
+    <tspan x="1202" dy="21">Consortium will</tspan>
+    <tspan x="1202" dy="21">be their major</tspan>
+    <tspan x="1202" dy="21">off-taker and</tspan>
+    <tspan x="1202" dy="21">prices will be</tspan>
+    <tspan x="1202" dy="21">negotiated</tspan>
+    <tspan x="1202" dy="21">biennially.</tspan>
+  </text>
+
+  <text x="1202" y="646" fill="#0F172A" font-size="14.5">
+    <tspan x="1202" dy="0">Experts and advanced</tspan>
+    <tspan x="1202" dy="21">technological support will be made</tspan>
+    <tspan x="1202" dy="21">available to the project and players</tspan>
+    <tspan x="1202" dy="21">to ensure a maximum output at all</tspan>
+    <tspan x="1202" dy="21">times.</tspan>
+  </text>
+</svg>

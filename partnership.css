@@ -1,0 +1,106 @@
+.partnership-page { background: var(--paper); }
+.partnership-masthead {
+  min-height: 490px;
+  padding: clamp(54px, 7vw, 92px) clamp(22px, 8vw, 124px) 74px;
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, .7fr);
+  align-items: center;
+  gap: clamp(36px, 7vw, 96px);
+  color: var(--paper);
+  background-color: var(--ink);
+  background-image:
+    linear-gradient(90deg, rgba(12, 33, 27, .82) 0%, rgba(12, 33, 27, .67) 52%, rgba(12, 33, 27, .76) 100%),
+    linear-gradient(0deg, rgba(12, 33, 27, .72), transparent 34%),
+    url("./partnership-nursery.jpg");
+  background-size: cover;
+  background-position: center 45%;
+}
+.partnership-masthead-copy { max-width: 680px; }
+.partnership-masthead h1 { margin: 0; font: 900 var(--display-size)/var(--display-leading) var(--display); letter-spacing: var(--display-tracking); text-wrap: balance; }
+.partnership-masthead h1 em, .partnership-request h2 em, .partnership-section h2 em { color: var(--citron); font-style: normal; }
+.partnership-masthead-copy > p { max-width: 510px; margin: 23px 0 24px; color: var(--paper); font-size: 15px; line-height: 1.7; }
+.partnership-request { padding: 27px 28px; color: var(--paper); background: var(--field); border: 1px solid #d7f44d66; }
+.partnership-request > span, .partnership-section-heading, .partnership-source-mark { color: var(--paper-dark); font: 700 9px/1.6 var(--mono); letter-spacing: .09em; }
+.partnership-request h2 { margin: 18px 0 13px; font: 900 clamp(26px, 3.2vw, 39px)/1.02 var(--display); letter-spacing: -.045em; }
+.partnership-request > p { margin: 0; color: var(--paper); font-size: 15px; line-height: 1.7; }
+.partnership-request > a { margin-top: 20px; display: inline-flex; gap: 12px; color: var(--citron); font: 700 10px var(--mono); text-decoration: none; }
+.partnership-request > a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.partnership-source-mark { position: absolute; right: clamp(22px, 8vw, 124px); bottom: 20px; margin: 0; }
+.partnership-content { max-width: 1200px; margin: 0 auto; padding: 34px clamp(22px, 7vw, 96px) 100px; }
+.partnership-section { padding: 58px 0 66px; border-bottom: 1px solid var(--line); scroll-margin-top: 26px; }
+.partnership-section-heading { margin: -11px 0 20px; display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 8px 18px; color: var(--muted); }
+.partnership-section h2 { max-width: 780px; margin: 0 0 23px; color: var(--ink); font: 900 var(--headline-size)/var(--headline-leading) var(--display); letter-spacing: var(--headline-tracking); text-wrap: balance; }
+.opportunity-section { padding-top: 49px; }
+.opportunity-copy { max-width: 760px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.opportunity-copy p, .partnership-ledger p, .wecare-grid p, .company-profile > p { margin: 0; color: var(--ink); font-size: 15px; line-height: 1.75; }
+.opportunity-contact { margin-top: 29px; padding: 18px 20px; display: flex; justify-content: space-between; align-items: center; gap: 18px; color: var(--ink-deep); background: var(--citron); text-decoration: none; }
+.opportunity-contact > span { font-size: 15px; font-weight: 700; }
+.opportunity-contact strong { flex: 0 0 auto; font: 700 10px var(--mono); }
+.opportunity-contact b { margin-left: 11px; font-size: 15px; font-weight: 400; }
+.opportunity-contact:hover { background: var(--citron); }
+.partnership-caveat { margin: 12px 0 0; color: var(--muted); font: 9px/1.6 var(--mono); }
+.partnership-ledger { border-top: 1px solid var(--line); }
+.partnership-ledger article { padding: 22px 0; display: grid; grid-template-columns: minmax(190px, .7fr) 1.3fr; gap: 30px; border-bottom: 1px solid var(--line); }
+.ledger-place { padding-top: 4px; color: var(--orange); font: 700 9px/1.7 var(--mono); letter-spacing: .06em; }
+.partnership-ledger h3 { margin: 0 0 7px; color: var(--ink); font: 700 20px var(--display); letter-spacing: -.03em; }
+.wecare-section { margin: 15px calc(clamp(22px, 7vw, 96px) * -1) 0; padding: 47px clamp(22px, 7vw, 96px) 40px; color: var(--paper); background: var(--field); border: 0; }
+.wecare-section .partnership-section-heading { color: var(--paper-dark); }
+.wecare-section h2 { color: var(--paper); }
+.wecare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 7vw, 90px); }
+.wecare-grid > div:first-child > p { max-width: 500px; color: var(--paper); }
+.wecare-grid h2 em { color: var(--citron); }
+.wecare-facts { border-top: 1px solid color-mix(in srgb, var(--paper) 35%, transparent); }
+.wecare-facts p { padding: 14px 0; color: var(--paper); border-bottom: 1px solid color-mix(in srgb, var(--paper) 35%, transparent); }
+.wecare-section .partnership-caveat { margin-top: 18px; color: var(--paper-dark); }
+.focus-section { padding-top: 61px; }
+.focus-ledger { display: grid; grid-template-columns: 1fr 1fr; column-gap: 38px; border-top: 1px solid var(--line); }
+.focus-ledger p { margin: 0; padding: 15px 0; display: grid; grid-template-columns: 34px 1fr; gap: 8px; align-items: baseline; border-bottom: 1px solid var(--line); color: var(--ink); font-size: 15px; line-height: 1.5; }
+.focus-ledger p span { color: var(--orange); font: 10px var(--mono); }
+.company-profile { margin-top: 52px; padding: 27px 0; display: grid; grid-template-columns: 1fr 1.15fr 1fr; gap: 25px; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--line); }
+.company-profile > div > span, .profile-signatory > strong { color: var(--muted); font: 700 9px var(--mono); letter-spacing: .08em; }
+.company-profile h2 { margin: 10px 0 0; color: var(--ink); font: 700 20px/1.2 var(--display); }
+.company-profile > p { font-size: 15px; }
+.profile-signatory { padding-left: 20px; border-left: 1px solid var(--line); }
+.profile-signatory > strong { margin-bottom: 8px; display: block; }
+.profile-source-note { margin-top: 26px; padding: 19px 21px; background: var(--paper-dark); }
+.profile-source-note > span { color: var(--ink); font: 700 9px var(--mono); letter-spacing: .08em; }
+.profile-source-note p { max-width: 75ch; margin: 7px 0 0; color: var(--ink); font-size: 15px; line-height: 1.7; }
+
+@media (max-width: 980px) {
+  .partnership-masthead { grid-template-columns: 1fr minmax(260px, .8fr); gap: 30px; padding-right: 7vw; padding-left: 7vw; }
+  .partnership-source-mark { right: 7vw; }
+  .partnership-content { padding-right: 7vw; padding-left: 7vw; }
+  .wecare-section { margin-right: -7vw; margin-left: -7vw; padding-right: 7vw; padding-left: 7vw; }
+}
+
+@media (max-width: 680px) {
+  .partnership-masthead {
+    min-height: 0;
+    padding: 49px 22px 62px;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    background-image:
+      linear-gradient(180deg, rgba(12, 33, 27, .8) 0%, rgba(12, 33, 27, .68) 48%, rgba(12, 33, 27, .8) 100%),
+      url("./partnership-nursery.jpg");
+    background-position: center 45%;
+  }
+  .partnership-masthead h1 { font-size: var(--display-size-mobile); }
+  .partnership-request { padding: 22px; }
+  .partnership-source-mark { right: 22px; bottom: 18px; left: 22px; font-size: 8px; }
+  .partnership-content { padding: 23px 22px 72px; }
+  .partnership-section { padding: 43px 0 49px; }
+  .opportunity-section { padding-top: 34px; }
+  .partnership-section h2 { font-size: var(--headline-size-mobile); }
+  .opportunity-copy, .wecare-grid { grid-template-columns: 1fr; gap: 17px; }
+  .opportunity-contact { align-items: flex-start; flex-direction: column; gap: 9px; }
+  .partnership-ledger article { grid-template-columns: 1fr; gap: 8px; padding: 18px 0; }
+  .wecare-section { margin: 10px -22px 0; padding: 33px 22px 30px; }
+  .focus-ledger { grid-template-columns: 1fr; }
+  .company-profile { margin-top: 35px; grid-template-columns: 1fr; gap: 15px; }
+  .profile-signatory { padding: 15px 0 0; border-top: 1px solid var(--line); border-left: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

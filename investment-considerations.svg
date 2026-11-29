@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 760" width="100%" height="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    
+    <filter id="cardShadow" x="-5%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.08" />
+    </filter>
+    <filter id="badgeShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.12" />
+    </filter>
+
+    
+    <linearGradient id="leadGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="supplyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#0369A1" />
+    </linearGradient>
+    <linearGradient id="offtakerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#172554" />
+    </linearGradient>
+    <linearGradient id="marketGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18181B" />
+      <stop offset="100%" stop-color="#09090B" />
+    </linearGradient>
+    <linearGradient id="partnerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5EEAD4" />
+      <stop offset="100%" stop-color="#2DD4BF" />
+    </linearGradient>
+    <linearGradient id="profitGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#84CC16" />
+      <stop offset="100%" stop-color="#4D7C0F" />
+    </linearGradient>
+  </defs>
+
+  
+
+  
+  <g>
+    <rect x="24" y="14" width="664" height="44" rx="6" fill="#93C5FD" fill-opacity="0.85" />
+    <text x="40" y="44" fill="#1E293B" font-size="28" font-weight="bold" letter-spacing="0.8">INVESTMENT CONSIDERATIONS</text>
+    <line x1="24" y1="62" x2="1456" y2="62" stroke="#94A3B8" stroke-width="1.5" />
+  </g>
+
+  
+  <g transform="translate(0, 92)">
+    
+    <g filter="url(#cardShadow)">
+      <path d="M 278 14 L 686 14 Q 696 14 696 24 L 696 164 Q 696 174 686 174 L 278 174 L 244 94 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+      <text x="296" y="48" fill="#1E293B" font-size="15.5">
+        <tspan x="296" dy="0">SMEX has in place, a strong team to</tspan>
+        <tspan x="296" dy="22">manage the affairs of the company. The</tspan>
+        <tspan x="296" dy="22">team, with a rich and diverse background,</tspan>
+        <tspan x="296" dy="22">possess the capability to steer the company</tspan>
+        <tspan x="296" dy="22">through its takeoff stage and beyond.</tspan>
+      </text>
+    </g>
+
+    
+    <g filter="url(#badgeShadow)">
+      <circle cx="144" cy="94" r="82" fill="url(#leadGrad)" stroke="#FFFFFF" stroke-width="4" />
+      <path d="M 86 122 L 122 68 L 148 102 L 170 76 L 202 122 Z" fill="#475569" opacity="0.55" />
+      <path d="M 122 68 L 112 84 L 122 80 L 130 86 Z" fill="#E2E8F0" opacity="0.85" />
+      <path d="M 170 76 L 161 90 L 170 86 L 178 91 Z" fill="#E2E8F0" opacity="0.85" />
+      <circle cx="144" cy="134" r="3" fill="#38BDF8" />
+      <line x1="144" y1="137" x2="144" y2="148" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" />
+      <text x="144" y="114" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="bold" letter-spacing="1.2">LEADERSHIP</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(0, 308)">
+    
+    <g filter="url(#cardShadow)">
+      <path d="M 278 14 L 686 14 Q 696 14 696 24 L 696 164 Q 696 174 686 174 L 278 174 L 244 94 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+      <text x="296" y="48" fill="#1E293B" font-size="15.5">
+        <tspan x="296" dy="0">The project is well organized and will have</tspan>
+        <tspan x="296" dy="22">farmer blocks focusing on specific crops as</tspan>
+        <tspan x="296" dy="22">well as irrigation systems to guarantee</tspan>
+        <tspan x="296" dy="22">maximum output. Constant supply of</tspan>
+        <tspan x="296" dy="22">produce is therefore assured all year round.</tspan>
+      </text>
+    </g>
+
+    
+    <g filter="url(#badgeShadow)">
+      <circle cx="144" cy="94" r="82" fill="url(#supplyGrad)" stroke="#FFFFFF" stroke-width="4" />
+      <circle cx="176" cy="68" r="18" fill="#10B981" opacity="0.9" />
+      <circle cx="176" cy="118" r="18" fill="#38BDF8" opacity="0.9" />
+      <rect x="104" y="64" width="26" height="22" rx="3" fill="#FBBF24" stroke="#B45309" stroke-width="1.2" />
+      <rect x="132" y="64" width="26" height="22" rx="3" fill="#F59E0B" stroke="#B45309" stroke-width="1.2" />
+      <rect x="118" y="42" width="26" height="22" rx="3" fill="#FCD34D" stroke="#B45309" stroke-width="1.2" />
+      <line x1="160" y1="74" x2="166" y2="70" stroke="#FFFFFF" stroke-width="2" />
+      <line x1="160" y1="104" x2="166" y2="110" stroke="#FFFFFF" stroke-width="2" />
+      <text x="128" y="122" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="bold" letter-spacing="1">SUPPLY</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(0, 524)">
+    
+    <g filter="url(#cardShadow)">
+      <path d="M 278 14 L 686 14 Q 696 14 696 24 L 696 164 Q 696 174 686 174 L 278 174 L 244 94 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+      <text x="296" y="62" fill="#1E293B" font-size="15.5">
+        <tspan x="296" dy="0">SMEX has a firm local off-taker and also has</tspan>
+        <tspan x="296" dy="22">arrangements with international off-takers</tspan>
+        <tspan x="296" dy="22">who are willing and ready to buy large</tspan>
+        <tspan x="296" dy="22">quantities of produce.</tspan>
+      </text>
+    </g>
+
+    
+    <g filter="url(#badgeShadow)">
+      <circle cx="144" cy="94" r="82" fill="#FFFFFF" stroke="url(#offtakerGrad)" stroke-width="8" />
+      <circle cx="144" cy="94" r="71" fill="none" stroke="#93C5FD" stroke-width="1.5" />
+      <text x="144" y="88" text-anchor="middle" fill="#1E3A8A" font-size="25" font-weight="bold">Off</text>
+      <text x="144" y="117" text-anchor="middle" fill="#1E3A8A" font-size="25" font-weight="bold">Taker</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(760, 92)">
+    
+    <g filter="url(#cardShadow)">
+      <path d="M 278 14 L 686 14 Q 696 14 696 24 L 696 164 Q 696 174 686 174 L 278 174 L 244 94 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+      <text x="296" y="40" fill="#1E293B" font-size="15.5">
+        <tspan x="296" dy="0">Strong, growing and constant global</tspan>
+        <tspan x="296" dy="21">demand for soya beans, sweet potatoes</tspan>
+        <tspan x="296" dy="21">(orange fresh), maize, coconuts and</tspan>
+        <tspan x="296" dy="21">cashew ensuring economic viability and</tspan>
+        <tspan x="296" dy="21">sustained profitability in the commodities</tspan>
+        <tspan x="296" dy="21">markets, all things being equal.</tspan>
+      </text>
+    </g>
+
+    
+    <g filter="url(#badgeShadow)">
+      <circle cx="144" cy="94" r="82" fill="url(#marketGrad)" stroke="#FFFFFF" stroke-width="4" />
+      <text x="144" y="68" text-anchor="middle" fill="#FFFFFF" font-size="16" font-style="italic" font-family="Georgia, serif">the</text>
+      <line x1="94" y1="77" x2="194" y2="77" stroke="#FFFFFF" stroke-width="1.8" />
+      <text x="144" y="114" text-anchor="middle" fill="#FFFFFF" font-size="30" font-weight="bold" letter-spacing="1.5">MARKET</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(760, 308)">
+    
+    <g filter="url(#cardShadow)">
+      <path d="M 278 14 L 686 14 Q 696 14 696 24 L 696 164 Q 696 174 686 174 L 278 174 L 244 94 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+      <text x="296" y="36" fill="#1E293B" font-size="15">
+        <tspan x="296" dy="0">SMEX has built international partnerships</tspan>
+        <tspan x="296" dy="20">with Producers Market (experts at creating</tspan>
+        <tspan x="296" dy="20">market linkages using a digital platform)</tspan>
+        <tspan x="296" dy="20">and AITST (experienced in empowering rural</tspan>
+        <tspan x="296" dy="20">communities of Sub-Saharan Africa using</tspan>
+        <tspan x="296" dy="20">capacity building and modern farming</tspan>
+        <tspan x="296" dy="20">technology practices). The synergies are</tspan>
+        <tspan x="296" dy="20">expect to translate into bottom-line growth.</tspan>
+      </text>
+    </g>
+
+    
+    <g filter="url(#badgeShadow)">
+      <circle cx="144" cy="94" r="82" fill="url(#partnerGrad)" stroke="#FFFFFF" stroke-width="4" />
+      <g transform="translate(106, 52)" fill="none" stroke="#134E4A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 8 24 L 22 12 L 38 22 L 54 12 L 68 24 L 56 38 L 42 46 Q 38 48 34 45 L 18 34 Z" fill="#134E4A" fill-opacity="0.15" />
+        <path d="M 24 26 L 36 18 L 52 28" />
+        <path d="M 24 38 L 28 42 M 30 42 L 34 46 M 36 45 L 40 49" />
+      </g>
+      <text x="144" y="132" text-anchor="middle" fill="#134E4A" font-size="14.5" font-weight="bold" letter-spacing="0.6">PARTNERSHIPS</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(760, 524)">
+    
+    <g filter="url(#cardShadow)">
+      <path d="M 278 14 L 686 14 Q 696 14 696 24 L 696 164 Q 696 174 686 174 L 278 174 L 244 94 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+      <text x="296" y="62" fill="#1E293B" font-size="15.5">
+        <tspan x="296" dy="0">Bright and expanding prospects coupled</tspan>
+        <tspan x="296" dy="22">with strong partnerships formed are</tspan>
+        <tspan x="296" dy="22">expected to sustain a strong growth</tspan>
+        <tspan x="296" dy="22">trajectory in profitability.</tspan>
+      </text>
+    </g>
+
+    
+    <g filter="url(#badgeShadow)">
+      <circle cx="144" cy="94" r="82" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3" />
+      <rect x="92" y="96" width="18" height="22" rx="2" fill="url(#profitGrad)" />
+      <rect x="116" y="80" width="18" height="38" rx="2" fill="url(#profitGrad)" />
+      <rect x="140" y="62" width="18" height="56" rx="2" fill="url(#profitGrad)" />
+      <rect x="164" y="44" width="18" height="74" rx="2" fill="url(#profitGrad)" />
+      <path d="M 86 106 Q 134 94 186 52" fill="none" stroke="#365314" stroke-width="3.5" stroke-linecap="round" />
+      <path d="M 176 49 L 190 48 L 187 62 Z" fill="#365314" />
+      <text x="144" y="142" text-anchor="middle" fill="#1E293B" font-size="13.5" font-weight="bold" letter-spacing="0.4">PROFITABILITY</text>
+    </g>
+  </g>
+</svg>

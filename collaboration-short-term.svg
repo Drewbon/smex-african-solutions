@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 820" width="100%" height="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    
+    <filter id="cardShadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#0F172A" flood-opacity="0.12" />
+    </filter>
+    <filter id="arrowShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0284C7" flood-opacity="0.22" />
+    </filter>
+
+    
+    <linearGradient id="greenBoxGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#84B14C" />
+      <stop offset="100%" stop-color="#6A9537" />
+    </linearGradient>
+    <linearGradient id="darkOvalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#090D16" />
+    </linearGradient>
+    <linearGradient id="nbOvalGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE" />
+      <stop offset="100%" stop-color="#BAE6FD" />
+    </linearGradient>
+    <linearGradient id="cycleArrowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+  </defs>
+
+  
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="28" y="24" width="234" height="236" rx="10" fill="url(#greenBoxGrad)" stroke="#FFFFFF" stroke-width="3.5" />
+    <text x="48" y="64" fill="#FFFFFF" font-size="16" font-weight="bold">
+      <tspan x="48" dy="0">◆ Financiers who</tspan>
+      <tspan x="64" dy="22">want to</tspan>
+      <tspan x="64" dy="22">collaborate only</tspan>
+      <tspan x="64" dy="22">for the short term</tspan>
+      <tspan x="64" dy="22">should note the</tspan>
+      <tspan x="64" dy="22">following:</tspan>
+    </text>
+  </g>
+
+  
+  <g filter="url(#cardShadow)">
+    <path d="M 278 124 L 352 124 L 352 98 L 404 142 L 352 186 L 352 160 L 278 160 Z" fill="url(#greenBoxGrad)" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" />
+  </g>
+
+  
+  
+  <g filter="url(#arrowShadow)">
+    <path d="M 885 248 L 912 226 L 924 240 L 932 288 L 884 280 L 896 266 Z" fill="url(#cycleArrowGrad)" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" />
+  </g>
+
+  
+  <g filter="url(#arrowShadow)">
+    <path d="M 924 532 L 932 580 L 884 572 L 896 558 L 872 538 L 898 516 Z" fill="url(#cycleArrowGrad)" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" />
+  </g>
+
+  
+  <g filter="url(#arrowShadow)">
+    <path d="M 556 572 L 508 580 L 516 532 L 528 546 L 552 524 L 574 544 Z" fill="url(#cycleArrowGrad)" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" />
+  </g>
+
+  
+  <g filter="url(#arrowShadow)">
+    <path d="M 516 288 L 508 240 L 556 248 L 544 262 L 568 282 L 542 304 Z" fill="url(#cycleArrowGrad)" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" />
+  </g>
+
+  
+  <g filter="url(#cardShadow)">
+    <ellipse cx="720" cy="142" rx="236" ry="118" fill="url(#darkOvalGrad)" stroke="#FFFFFF" stroke-width="4" />
+    <text x="720" y="102" text-anchor="middle" fill="#FFFFFF" font-size="16">
+      <tspan x="720" dy="0">Financing starts from a</tspan>
+      <tspan x="720" dy="22">minimum of <tspan font-weight="bold" text-decoration="underline">USD 50,000</tspan> with</tspan>
+      <tspan x="720" dy="22">a <tspan font-weight="bold" text-decoration="underline">15%</tspan> expected return on</tspan>
+      <tspan x="720" dy="22">investment <tspan font-weight="bold" text-decoration="underline">at the end of the</tspan></tspan>
+      <tspan x="720" dy="22"><tspan font-weight="bold" text-decoration="underline">annual cropping cycle.</tspan></tspan>
+    </text>
+  </g>
+
+  
+  <g filter="url(#cardShadow)">
+    <ellipse cx="1044" cy="410" rx="206" ry="112" fill="url(#darkOvalGrad)" stroke="#FFFFFF" stroke-width="4" />
+    <text x="1044" y="380" text-anchor="middle" fill="#FFFFFF" font-size="16">
+      <tspan x="1044" dy="0">The short term collaboration</tspan>
+      <tspan x="1044" dy="22">is up to <tspan font-weight="bold" text-decoration="underline">12 months,</tspan></tspan>
+      <tspan x="1044" dy="22">coinciding with the annual</tspan>
+      <tspan x="1044" dy="22">cropping cycle.</tspan>
+    </text>
+  </g>
+
+  
+  <g filter="url(#cardShadow)">
+    <ellipse cx="720" cy="678" rx="224" ry="112" fill="url(#darkOvalGrad)" stroke="#FFFFFF" stroke-width="4" />
+    <text x="720" y="662" text-anchor="middle" fill="#FFFFFF" font-size="16">
+      <tspan x="720" dy="0">The dominant crop for the</tspan>
+      <tspan x="720" dy="22">short-term collaboration is</tspan>
+      <tspan x="720" dy="22">the <tspan font-weight="bold" text-decoration="underline">soybean crop.</tspan></tspan>
+    </text>
+  </g>
+
+  
+  <g filter="url(#cardShadow)">
+    <ellipse cx="396" cy="410" rx="206" ry="112" fill="url(#darkOvalGrad)" stroke="#FFFFFF" stroke-width="4" />
+    <text x="396" y="370" text-anchor="middle" fill="#FFFFFF" font-size="16">
+      <tspan x="396" dy="0">After the 12 month cropping</tspan>
+      <tspan x="396" dy="22">cycle, the Financier may</tspan>
+      <tspan x="396" dy="22">choose to <tspan font-weight="bold" text-decoration="underline">withdraw</tspan> when</tspan>
+      <tspan x="396" dy="22">the farming season comes</tspan>
+      <tspan x="396" dy="22">to a close.</tspan>
+    </text>
+  </g>
+
+  
+  <g filter="url(#cardShadow)">
+    <path d="M 946 142 L 1066 112 L 1066 158 Z" fill="url(#nbOvalGrad)" stroke="#0284C7" stroke-width="2.5" stroke-linejoin="round" />
+    <ellipse cx="1256" cy="128" rx="188" ry="86" fill="url(#nbOvalGrad)" stroke="#0284C7" stroke-width="2.5" />
+    <text x="1256" y="106" text-anchor="middle" fill="#0F172A" font-size="15.5">
+      <tspan x="1256" dy="0"><tspan font-weight="bold">NB:</tspan> There are two (2)</tspan>
+      <tspan x="1256" dy="21">cropping cycles (major</tspan>
+      <tspan x="1256" dy="21">and minor) in each</tspan>
+      <tspan x="1256" dy="21">annual cropping cycle.</tspan>
+    </text>
+  </g>
+</svg>
