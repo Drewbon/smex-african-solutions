@@ -323,7 +323,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--orange); outlin
 .site-footer > p { max-width: 260px; margin: 0; color: #c4d0c2; font-size: 12px; line-height: 1.6; }
 .footer-meta { display: flex; flex-direction: column; gap: 8px; color: #aab8a8; font: 8px var(--mono); letter-spacing: .07em; text-align: right; }
 .builder-credit { display: flex; align-items: center; gap: 12px; font-style: normal; }
-.builder-credit-avatar { width: 64px; height: 64px; flex: 0 0 64px; object-fit: cover; background: var(--paper); border: 1px solid #aab8a8; }
+.builder-credit-avatar { width: 48px; height: 48px; flex: 0 0 48px; object-fit: cover; background: var(--paper); border: 1px solid #aab8a8; }
 .builder-credit-copy { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; }
 .builder-credit-label { color: #aab8a8; font: 700 8px/1.35 var(--mono); letter-spacing: .08em; text-transform: uppercase; }
 .builder-credit-name { color: var(--paper); font-size: 12px; line-height: 1.4; }
