@@ -146,7 +146,7 @@
 .proposal-disclaimer h2 em { color: var(--citron); }
 .proposal-disclaimer > p { color: #dae2d6; font-size: 12px; line-height: 1.8; }
 .proposal-disclaimer > a { margin-top: 13px; display: inline-flex; gap: 14px; color: var(--citron); font-size: 11px; text-decoration-thickness: 1px; text-underline-offset: 4px; }
-.proposal-footer { min-height: 122px; padding: 27px clamp(22px, 6vw, 90px); display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 25px; color: var(--paper); background: var(--ink-deep); }
+.proposal-footer { min-height: 122px; padding: 27px clamp(22px, 6vw, 90px); display: grid; grid-template-columns: auto minmax(160px, 1fr) auto auto; align-items: center; gap: 25px; color: var(--paper); background: var(--ink-deep); }
 .proposal-footer > p { color: #c4d0c2; font-size: 10px; line-height: 1.5; }
 .proposal-footer > a:last-child { color: var(--citron); font: 10px var(--mono); text-decoration-thickness: 1px; text-underline-offset: 4px; }
 .proposal-footer > a:last-child span { margin-left: 8px; }
@@ -154,6 +154,9 @@
 @media (max-width: 940px) {
   .proposal-masthead { grid-template-columns: 1fr minmax(240px, .7fr); }
   .proposal-body { grid-template-columns: 160px minmax(0, 1fr); gap: 36px; }
+  .proposal-footer { grid-template-columns: auto minmax(0, 1fr) auto; gap: 20px; }
+  .proposal-footer .builder-credit { grid-column: 1 / 3; grid-row: 2; }
+  .proposal-footer > a:last-child { grid-column: 3; grid-row: 1 / 3; justify-self: end; }
   .partner-ledger article { grid-template-columns: 1fr 1fr; }
   .partner-ledger article > p { grid-column: 2; }
   .risk-ledger article { grid-template-columns: 115px 1fr; }
@@ -198,9 +201,10 @@
   .contact-ledger > div { padding: 15px 0; }
   .contact-ledger > div + div { padding-left: 0; border-top: 1px solid #aeb8a9; border-left: 0; }
   .proposal-disclaimer { padding: 25px 19px; }
-  .proposal-footer { padding: 27px 22px; grid-template-columns: 1fr auto; gap: 17px 12px; }
+  .proposal-footer { padding: 27px 22px; grid-template-columns: auto minmax(0, 1fr); gap: 17px 12px; }
   .proposal-footer > p { grid-column: 1 / -1; grid-row: 2; margin: 0; }
-  .proposal-footer > a:last-child { font-size: 8px; }
+  .proposal-footer .builder-credit { grid-column: 1 / -1; grid-row: 3; }
+  .proposal-footer > a:last-child { grid-column: 2; grid-row: 1; justify-self: end; font-size: 8px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
