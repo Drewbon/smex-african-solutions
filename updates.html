@@ -1,0 +1,80 @@
+---
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#15362c" />
+    <meta name="description" content="News and updates from SMEX African Solutions." />
+    <title>Updates — SMEX African Solutions</title>
+    <link rel="stylesheet" href="./styles.css?v=footer-no-avatar" />
+    <link rel="stylesheet" href="./updates.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body class="updates-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <a class="wordmark" href="./index.html#top" aria-label="SMEX African Solutions home">
+        <img class="wordmark-logo" src="./smex-logo.png" alt="" width="1102" height="524">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-toggle-label">Menu</span>
+        <span class="menu-toggle-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="./index.html#approach">Our approach</a>
+        <a href="./index.html#work">Focus areas</a>
+        <a href="./updates.html" aria-current="page">Updates</a>
+        <a href="./partnership-opportunities.html">Partnership Opportunities</a>
+        <a href="./proposal.html">2020 teaser</a>
+        <a href="./index.html#people">People</a>
+        <a class="nav-contact" href="./index.html#contact">Start a conversation <span aria-hidden="true">&#8599;</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="updates-masthead" aria-labelledby="updates-title">
+        <h1 id="updates-title">Updates from <em>the field.</em></h1>
+        <p>News and updates from SMEX African Solutions.</p>
+      </section>
+
+      <section class="updates-listing" aria-labelledby="updates-list-title">
+        <h2 id="updates-list-title">Latest updates</h2>
+        <div class="updates-list">
+          {% assign published_updates = site.updates | where_exp: "update", "update.date <= site.time" | sort: "date" | reverse %}
+          {% if published_updates.size > 0 %}
+            {% for update in published_updates %}
+              <article class="updates-entry">
+                <time datetime="{{ update.date | date_to_xmlschema }}">{{ update.date | date: "%B %d, %Y" }}</time>
+                <div>
+                  <h3>{{ update.title | escape }}</h3>
+                  <div class="updates-entry-content">{{ update.content }}</div>
+                </div>
+              </article>
+            {% endfor %}
+          {% else %}
+            <p class="updates-empty">No updates have been published yet.</p>
+          {% endif %}
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-wordmark" href="./index.html#top" aria-label="SMEX African Solutions home">
+        <img class="wordmark-logo" src="./smex-logo.png" alt="" width="1102" height="524">
+      </a>
+      <p>Agriculture works better when the system works together.</p>
+      <address class="builder-credit">
+        <span class="builder-credit-copy">
+          <span class="builder-credit-label">Website built by</span>
+          <strong class="builder-credit-name">orionwebster</strong>
+          <a href="mailto:andrewsamoako1234@gmail.com">andrewsamoako1234@gmail.com</a>
+          <a href="tel:+233533782995">053 378 2995</a>
+        </span>
+      </address>
+      <div class="footer-meta"><span>KWABENYA, ACCRA, GHANA</span><span>Copyright SMEX African Solutions</span></div>
+    </footer>
+  </body>
+</html>

@@ -1,4 +1,6 @@
-﻿<!--
+---
+---
+<!--
 THESIS: SMEX connects the people and practical support behind agriculture, refusing the generic sustainability hero.
 OWN-WORLD: A Ghanaian field manual in deep ink-green, electric citron, and chalk, built from plotted lines, folios, and working diagrams.
 STORY: See how the agricultural value chain connects, explore SMEX's work, then start a conversation.
@@ -17,6 +19,7 @@ FORM: Field-manual direction, fifth of seven grounded concepts; narrative-scroll
     />
     <title>SMEX African Solutions &mdash; Agriculture works together</title>
     <link rel="stylesheet" href="./styles.css?v=footer-no-avatar" />
+    <link rel="stylesheet" href="./updates.css" />
     <script src="./script.js" defer></script>
   </head>
   <body>
@@ -33,6 +36,7 @@ FORM: Field-manual direction, fifth of seven grounded concepts; narrative-scroll
       <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
         <a href="#approach">Our approach</a>
         <a href="#work">Focus areas</a>
+        <a href="./updates.html">Updates</a>
         <a href="./partnership-opportunities.html">Partnership Opportunities</a>
         <a href="./proposal.html">2020 teaser</a>
         <a href="#people">People</a>
@@ -161,6 +165,29 @@ FORM: Field-manual direction, fifth of seven grounded concepts; narrative-scroll
           <span class="garden-project-action">Explore the concept <b aria-hidden="true">&#8599;</b></span>
         </a>
         <p class="garden-project-note">Undated concept document. Proposed partnerships and implementation status require confirmation.</p>
+      </section>
+
+      <section class="updates-preview" aria-labelledby="updates-title">
+        <div class="updates-preview-heading">
+          <h2 id="updates-title">Updates from <em>the field.</em></h2>
+          <a class="text-link" href="./updates.html">All updates <span aria-hidden="true">&#8599;</span></a>
+        </div>
+        <div class="updates-preview-list">
+          {% assign latest_updates = site.updates | where_exp: "update", "update.date <= site.time" | sort: "date" | reverse %}
+          {% if latest_updates.size > 0 %}
+            {% for update in latest_updates limit: 3 %}
+              <article class="updates-preview-row">
+                <time datetime="{{ update.date | date_to_xmlschema }}">{{ update.date | date: "%b %d, %Y" }}</time>
+                <div>
+                  <h3>{{ update.title | escape }}</h3>
+                  <p>{{ update.content | strip_html | strip_newlines | truncate: 170 }}</p>
+                </div>
+              </article>
+            {% endfor %}
+          {% else %}
+            <p class="updates-empty">No updates have been published yet.</p>
+          {% endif %}
+        </div>
       </section>
 
       <section class="people-section" id="people" aria-labelledby="people-title">

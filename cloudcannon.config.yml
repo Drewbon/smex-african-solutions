@@ -1,0 +1,34 @@
+collections_config:
+  updates:
+    path: _updates
+    name: Updates
+    singular_name: Update
+    description: Create and manage public updates shown on the Updates page and homepage.
+    output: false
+    sort:
+      key: date
+      order: descending
+    preview:
+      text:
+        - title
+      subtext:
+        - date
+    _enabled_editors:
+      - content
+    _inputs:
+      title:
+        type: text
+        label: Update title
+        options:
+          required: true
+      date:
+        type: date
+        label: Publication date
+        options:
+          required: true
+    schemas:
+      default:
+        name: Update
+        path: .cloudcannon/schemas/update.md
+    create:
+      path: '[relative_base_path]/{date|year}-{date|month}-{date|day}-{title|slugify}[count].md'
