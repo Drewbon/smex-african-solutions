@@ -46,11 +46,11 @@
           {% assign published_updates = site.updates | where_exp: "update", "update.date <= site.time" | sort: "date" | reverse %}
           {% if published_updates.size > 0 %}
             {% for update in published_updates %}
-              <article class="updates-entry">
+              <article class="updates-entry{% if update.presentation_embed %} updates-entry-embedded{% endif %}">
                 <time datetime="{{ update.date | date_to_xmlschema }}">{{ update.date | date: "%B %d, %Y" }}</time>
-                <div>
+                <div class="updates-entry-main">
                   <h3>{{ update.title | escape }}</h3>
-                  <div class="updates-entry-content">{{ update.content }}</div>
+                  <div class="updates-entry-content{% if update.presentation_embed %} updates-entry-content-embedded{% endif %}">{{ update.content }}</div>
                 </div>
               </article>
             {% endfor %}
