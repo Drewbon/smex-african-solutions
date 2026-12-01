@@ -7,7 +7,11 @@ The *Opportunities for Green Spaces in Ghana* presentation shares empirical rese
 
 ## Urbanization pressure on Greater Accra
 
-The presentation reports that Greater Accra is 83.8% built-up, up from 55.1% two decades earlier. It describes rapid land conversion as a pressure on public parks, canopy cover, and restorative spaces. Urban heat islands, traffic density, and overcrowding are identified as factors that heighten stress risks.
+The presentation reports 83.8% built-up area coverage in Greater Accra, up from 55.1% in two decades.
+
+**Shrinking natural refuges:** Rapid land conversion reduces public parks, canopy cover, and restorative spaces.
+
+**Escalating stress factors:** Urban heat islands, traffic density, and overcrowding heighten stress risks.
 
 <figure class="updates-photo">
   <img src="./assets/updates/greater-accra-aerial.jpg" alt="Aerial view of Greater Accra's dense urban landscape">
@@ -30,7 +34,9 @@ These figures and claims are reproduced from the presentation and have not been 
 
 ## University of Ghana, Legon: a living lab
 
-The presentation identifies Legon Botanical Gardens as an urban green anchor for ecological study, passive rest, and mental rejuvenation. It describes the campus tree canopy as providing cooler walkways, reduced noise pollution, and restorative outdoor study zones. It also presents the University as a pioneer in research on urban forestry and public health in sub-Saharan Africa.
+- **Legon Botanical Gardens:** A vital urban green anchor for ecological study, passive rest, and mental rejuvenation.
+- **Campus tree canopy:** Provides cooling walkways, reduced noise pollution, and restorative outdoor study zones.
+- **Academic leadership:** Pioneering research in sub-Saharan Africa on urban forestry and public health synergies.
 
 <figure class="updates-photo">
   <img src="./assets/updates/legon-botanical-garden.jpg" alt="Green plants and flowering trees at Legon Botanical Gardens">
@@ -45,10 +51,10 @@ The presentation identifies Legon Botanical Gardens as an urban green anchor for
 
 ## Implementation roadmap
 
-1. **Immediate — green mapping:** Inventory existing green patches across the Greater Accra Metropolitan Area.
-2. **Mid-term — policy reform:** Mandate minimum green-space ratios in municipal planning bylaws.
-3. **Scale — micro-parks:** Convert underused spaces into accessible neighborhood pocket gardens.
-4. **Evaluation — health metrics:** Track long-term community stress reduction and health outcomes.
+1. **Phase 1 — Immediate, green mapping:** Inventory existing green patches across the Greater Accra Metropolitan Area.
+2. **Phase 2 — Mid-term, policy reform:** Mandate minimum green-space ratios in urban municipal planning bylaws.
+3. **Phase 3 — Scale, micro-parks:** Convert underutilized spaces into accessible neighborhood pocket gardens.
+4. **Phase 4 — Evaluation, health metrics:** Track long-term community stress reduction and health outcomes.
 
 ## Conclusion
 
