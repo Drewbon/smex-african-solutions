@@ -1,4 +1,10 @@
 ---
 title:
 date:
+cover_label:
+institution:
+summary:
+event:
+department:
+location:
 ---

@@ -180,7 +180,8 @@ FORM: Field-manual direction, fifth of seven grounded concepts; narrative-scroll
                 <time datetime="{{ update.date | date_to_xmlschema }}">{{ update.date | date: "%b %d, %Y" }}</time>
                 <div>
                   <h3>{{ update.title | escape }}</h3>
-                  <p>{{ update.content | strip_html | strip_newlines | truncate: 170 }}</p>
+                  {% assign update_preview = update.summary | default: update.content %}
+                  <p>{{ update_preview | strip_html | strip_newlines | truncate: 170 }}</p>
                 </div>
               </article>
             {% endfor %}

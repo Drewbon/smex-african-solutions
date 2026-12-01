@@ -46,13 +46,38 @@
           {% assign published_updates = site.updates | where_exp: "update", "update.date <= site.time" | sort: "date" | reverse %}
           {% if published_updates.size > 0 %}
             {% for update in published_updates %}
-              <article class="updates-entry">
-                <time datetime="{{ update.date | date_to_xmlschema }}">{{ update.date | date: "%B %d, %Y" }}</time>
-                <div>
-                  <h3>{{ update.title | escape }}</h3>
-                  <div class="updates-entry-content">{{ update.content }}</div>
-                </div>
-              </article>
+              {% assign update_body = update.content | strip %}
+              {% if update.cover_label or update.summary %}
+                <article class="updates-entry updates-entry-cover">
+                  <header class="updates-entry-cover-header">
+                    <p class="updates-cover-kicker">
+                      {% if update.cover_label %}<span class="updates-cover-badge">{{ update.cover_label | escape }}</span>{% endif %}
+                      {% if update.institution %}<span>{{ update.institution | escape }}</span>{% endif %}
+                    </p>
+                    <h3>{{ update.title | escape }}</h3>
+                    {% if update.summary %}<p class="updates-cover-summary">{{ update.summary | escape }}</p>{% endif %}
+                    {% if update.event or update.department or update.location %}
+                      <div class="updates-cover-details">
+                        <p>
+                          {% if update.event %}{{ update.event | escape }}{% endif %}
+                          {% if update.event and update.department %}<span aria-hidden="true"> • </span>{% endif %}
+                          {% if update.department %}{{ update.department | escape }}{% endif %}
+                        </p>
+                        {% if update.location %}<p class="updates-cover-location">{{ update.location | escape }}</p>{% endif %}
+                      </div>
+                    {% endif %}
+                  </header>
+                  {% if update_body != "" %}<div class="updates-entry-content">{{ update.content }}</div>{% endif %}
+                </article>
+              {% else %}
+                <article class="updates-entry">
+                  <time datetime="{{ update.date | date_to_xmlschema }}">{{ update.date | date: "%B %d, %Y" }}</time>
+                  <div>
+                    <h3>{{ update.title | escape }}</h3>
+                    <div class="updates-entry-content">{{ update.content }}</div>
+                  </div>
+                </article>
+              {% endif %}
             {% endfor %}
           {% else %}
             <p class="updates-empty">No updates have been published yet.</p>

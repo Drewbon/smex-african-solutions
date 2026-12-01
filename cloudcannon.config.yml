@@ -26,6 +26,24 @@ collections_config:
         label: Publication date
         options:
           required: true
+      cover_label:
+        type: text
+        label: Cover badge
+      institution:
+        type: text
+        label: Institution
+      summary:
+        type: textarea
+        label: Cover summary
+      event:
+        type: text
+        label: Event
+      department:
+        type: text
+        label: Department
+      location:
+        type: text
+        label: Location
     schemas:
       default:
         name: Update
