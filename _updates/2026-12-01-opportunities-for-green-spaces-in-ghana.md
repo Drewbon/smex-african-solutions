@@ -3,7 +3,7 @@ title: "Opportunities for Green Spaces in Ghana"
 date: 2026-12-01
 ---
 
-The *Opportunities for Green Spaces in Ghana* presentation shares research insights on urban nature, psychological resilience, and mental wellbeing in local communities. It was presented at the 2026 Nature for Mental Wellbeing Seminar, Department of Geography & Resource Development, University of Ghana, Legon.
+The *Opportunities for Green Spaces in Ghana* presentation shares empirical research insights on urban nature, psychological resilience, and mental wellbeing in local communities. It was presented at the 2026 Nature for Mental Wellbeing Seminar, Department of Geography & Resource Development, University of Ghana, Legon, Accra.
 
 ## Urbanization pressure on Greater Accra
 
@@ -56,4 +56,12 @@ The presentation describes green spaces as essential preventive healthcare infra
 
 Thank you. Questions and discussion.
 
-Image sources credited in the presentation include [Review of Religions](https://www.reviewofreligions.org/), [Michigan State University's IPF](https://ipf.msu.edu/), and the [American Society of Landscape Architects](https://www.asla.org/).
+The closing slide identifies the event as the Nature for Mental Wellbeing Seminar 2026 at the University of Ghana, Legon.
+
+## Image sources listed in the presentation
+
+The presentation's final slide credits these image sources:
+
+- Greater Accra image — [Review of Religions](https://www.reviewofreligions.org/wp-content/uploads/2026/01/ghana.jpg)
+- Legon Botanical Gardens image — [Michigan State University's IPF](https://ipf.msu.edu/sites/default/files/styles/content_image_900px_/public/2025-07/gardenspots1.jpg?itok=Fc_y28LC)
+- Park image shown on the source slide — [American Society of Landscape Architects](https://www.asla.org/getContentAsset/4f6832d7-3833-43a3-95d7-776628aeb0a2/e477a59e-1df6-4e2f-9986-20ab37342540/China-Basin-Park_High-Res_12-rs.webp?language=en-US)
