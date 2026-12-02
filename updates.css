@@ -235,6 +235,49 @@
   font-size: 14px;
   line-height: 1.55;
 }
+.updates-roadmap {
+  width: min(1120px, calc(100vw - 44px));
+  margin: 30px 0 0 50%;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  transform: translateX(-50%);
+  list-style: none;
+}
+.updates-roadmap-phase {
+  min-width: 0;
+  min-height: 188px;
+  padding: 22px 20px;
+  border: 1px solid var(--line);
+  border-bottom: 4px solid var(--field);
+  background: #fff;
+}
+.updates-roadmap-phase:nth-child(2) { border-bottom-color: var(--orange); }
+.updates-roadmap-phase:nth-child(3) { border-bottom-color: #9baa25; }
+.updates-roadmap-phase:nth-child(4) { border-bottom-color: var(--ink-deep); }
+.updates-roadmap-label {
+  margin: 0 0 12px;
+  color: var(--field);
+  font: 700 11px/1.4 var(--sans);
+  letter-spacing: .025em;
+  text-transform: uppercase;
+}
+.updates-roadmap-phase:nth-child(2) .updates-roadmap-label { color: #a94c25; }
+.updates-roadmap-phase:nth-child(3) .updates-roadmap-label { color: #657016; }
+.updates-roadmap-phase:nth-child(4) .updates-roadmap-label { color: var(--ink-deep); }
+.updates-roadmap-phase h3 {
+  margin: 0 0 8px;
+  color: var(--ink);
+  font: 800 17px/1.25 var(--display);
+  letter-spacing: -.025em;
+}
+.updates-roadmap-phase > p:last-child {
+  margin: 0;
+  color: #405347;
+  font-size: 13px;
+  line-height: 1.5;
+}
 .updates-empty { margin: 0; padding: 25px 0; color: #526055; font-size: 14px; line-height: 1.7; }
 
 .updates-preview { padding: 96px clamp(22px, 11vw, 174px) 104px; background: var(--paper-dark); }
@@ -248,6 +291,10 @@
 .updates-preview-row h3 { margin: 0; color: var(--ink); font: 700 clamp(17px, 2vw, 22px)/1.25 var(--display); letter-spacing: -.035em; }
 .updates-preview-row p { max-width: 68ch; margin: 8px 0 0; color: #526055; font-size: 13px; line-height: 1.7; }
 .updates-preview .updates-empty { padding: 20px 0; }
+
+@media (max-width: 900px) {
+  .updates-roadmap { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 
 @media (max-width: 680px) {
   .updates-page .updates-masthead { padding: 67px 22px 55px; grid-template-columns: 1fr; gap: 22px; }
@@ -317,6 +364,15 @@
     grid-template-columns: 34px minmax(0, 1fr);
     gap: 12px;
     padding: 17px 15px;
+  }
+  .updates-roadmap {
+    width: 100%;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .updates-roadmap-phase {
+    min-height: 0;
+    padding: 20px;
   }
   .updates-preview { padding: 73px 22px 78px; }
   .updates-preview-heading { display: block; }

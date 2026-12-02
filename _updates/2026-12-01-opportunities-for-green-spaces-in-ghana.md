@@ -147,3 +147,28 @@ The presentation reports built-up area coverage in Greater Accra at **83.8%**, u
     </div>
   </li>
 </ol>
+
+## Roadmap for nature-based wellbeing
+
+<ol class="updates-roadmap">
+  <li class="updates-roadmap-phase">
+    <p class="updates-roadmap-label">Phase 1 <span aria-hidden="true">•</span> Immediate</p>
+    <h3>Green Mapping</h3>
+    <p>Inventory existing green patches across Greater Accra Metropolitan Area.</p>
+  </li>
+  <li class="updates-roadmap-phase">
+    <p class="updates-roadmap-label">Phase 2 <span aria-hidden="true">•</span> Mid-term</p>
+    <h3>Policy Reform</h3>
+    <p>Mandate minimum green space ratios in urban municipal planning bylaws.</p>
+  </li>
+  <li class="updates-roadmap-phase">
+    <p class="updates-roadmap-label">Phase 3 <span aria-hidden="true">•</span> Scale</p>
+    <h3>Micro-Parks</h3>
+    <p>Convert underutilized spaces into accessible neighborhood pocket gardens.</p>
+  </li>
+  <li class="updates-roadmap-phase">
+    <p class="updates-roadmap-label">Phase 4 <span aria-hidden="true">•</span> Evaluation</p>
+    <h3>Health Metrics</h3>
+    <p>Track long-term community stress reduction and health outcomes.</p>
+  </li>
+</ol>
