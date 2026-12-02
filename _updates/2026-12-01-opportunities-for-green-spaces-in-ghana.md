@@ -121,3 +121,29 @@ The presentation reports built-up area coverage in Greater Accra at **83.8%**, u
     </article>
   </div>
 </div>
+
+## Key opportunities for urban Ghana
+
+<ol class="updates-opportunities">
+  <li>
+    <span class="updates-opportunity-number" aria-hidden="true">1</span>
+    <div>
+      <h3>Institutional Park Protection</h3>
+      <p>Protect existing urban parks through statutory user rights and anti-encroachment laws.</p>
+    </div>
+  </li>
+  <li>
+    <span class="updates-opportunity-number" aria-hidden="true">2</span>
+    <div>
+      <h3>Green Street Infrastructure</h3>
+      <p>Integrate shade trees, bioswales, and pedestrian green corridors into street-network planning.</p>
+    </div>
+  </li>
+  <li>
+    <span class="updates-opportunity-number" aria-hidden="true">3</span>
+    <div>
+      <h3>Community Prescriptions</h3>
+      <p>Partner healthcare centres with park management for green-prescription wellness programmes.</p>
+    </div>
+  </li>
+</ol>
