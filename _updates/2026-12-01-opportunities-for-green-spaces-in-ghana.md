@@ -172,3 +172,13 @@ The presentation reports built-up area coverage in Greater Accra at **83.8%**, u
     <p>Track long-term community stress reduction and health outcomes.</p>
   </li>
 </ol>
+
+<section class="updates-conclusion" aria-labelledby="updates-conclusion-title">
+  <p class="updates-conclusion-label">Conclusion &amp; perspective</p>
+  <h2 id="updates-conclusion-title">Green spaces are essential preventive healthcare infrastructure.</h2>
+  <p class="updates-conclusion-copy">Protecting urban nature in Ghana is a direct investment in the mental wellbeing and psychological resilience of future generations.</p>
+  <div class="updates-conclusion-thanks">
+    <strong>Thank You <span aria-hidden="true">•</span> Questions &amp; Discussion</strong>
+    <span>Nature for Mental Wellbeing Seminar 2026 | UG, Legon</span>
+  </div>
+</section>
