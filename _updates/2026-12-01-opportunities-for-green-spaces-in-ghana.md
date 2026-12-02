@@ -99,3 +99,25 @@ The presentation reports built-up area coverage in Greater Accra at **83.8%**, u
     <p>Tree canopy coverage lowers ambient heat and physical stress.</p>
   </article>
 </div>
+
+## University of Ghana Legon: a living lab
+
+<div class="updates-living-lab">
+  <figure class="updates-living-lab-photo">
+    <img src="./assets/updates/legon-botanical-garden.jpg" alt="Gardens and flowering plants at Legon Botanical Gardens" loading="lazy" decoding="async">
+  </figure>
+  <div class="updates-living-lab-details">
+    <article>
+      <h3>Legon Botanical Gardens</h3>
+      <p>A vital urban green anchor for ecological study, passive rest, and mental rejuvenation.</p>
+    </article>
+    <article>
+      <h3>Campus Tree Canopy</h3>
+      <p>Provides cooling on walkways, reduced noise pollution, and restorative outdoor study zones.</p>
+    </article>
+    <article>
+      <h3>Academic Leadership</h3>
+      <p>Pioneering research in sub-Saharan Africa on urban forestry and public health strategies.</p>
+    </article>
+  </div>
+</div>
