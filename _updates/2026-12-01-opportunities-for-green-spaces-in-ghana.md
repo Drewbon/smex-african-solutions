@@ -60,3 +60,42 @@ The presentation reports built-up area coverage in Greater Accra at **83.8%**, u
 </div>
 
 *These figures are reproduced from the supplied seminar presentation and have not been independently verified here.*
+
+## How green spaces restore wellbeing
+
+<div class="updates-mechanisms" aria-label="Mechanisms by which green spaces restore wellbeing">
+  <article class="updates-mechanism updates-mechanism-field">
+    <svg class="updates-mechanism-icon" viewBox="0 0 48 48" role="img" aria-label="Attention restoration symbol">
+      <path d="M10 15h22c4 0 4-6 0-6H20"/>
+      <path d="M10 24h28c5 0 5-7 0-7H18"/>
+      <path d="M10 33h20c4 0 4-6 0-6H24"/>
+    </svg>
+    <h3>Attention Restoration</h3>
+    <p>Natural foliage eases cognitive fatigue and restores focus.</p>
+  </article>
+
+  <article class="updates-mechanism updates-mechanism-orange">
+    <svg class="updates-mechanism-icon" viewBox="0 0 48 48" role="img" aria-label="Social cohesion symbol">
+      <circle cx="24" cy="13" r="6"/>
+      <circle cx="11" cy="18" r="5"/>
+      <circle cx="37" cy="18" r="5"/>
+      <path d="M14 38v-5c0-7 4-11 10-11s10 4 10 11v5Z"/>
+      <path d="M3 34v-3c0-5 3-8 8-8 3 0 5 1 7 3M45 34v-3c0-5-3-8-8-8-3 0-5 1-7 3"/>
+    </svg>
+    <h3>Social Cohesion</h3>
+    <p>Shared green hubs foster community trust and informal support.</p>
+  </article>
+
+  <article class="updates-mechanism updates-mechanism-citron">
+    <svg class="updates-mechanism-icon" viewBox="0 0 48 48" role="img" aria-label="Microclimate cooling symbol">
+      <path d="M17 31a7 7 0 1 1 7-7v9"/>
+      <path d="M24 24v15"/>
+      <path d="M24 34h7"/>
+      <circle cx="24" cy="38" r="3"/>
+      <path d="M37 10v18"/>
+      <path d="m31 21 6 7 6-7"/>
+    </svg>
+    <h3>Microclimate Cooling</h3>
+    <p>Tree canopy coverage lowers ambient heat and physical stress.</p>
+  </article>
+</div>
